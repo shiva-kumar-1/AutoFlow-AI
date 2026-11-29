@@ -1,0 +1,36 @@
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Git
+.git
+.gitignore
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend deployed separately
+frontend/
+node_modules/
+
+# Local logs
+logs/
+*.log
+
+# Local development settings
+.vscode/
+.idea/
+
+# Tests and documentation
+tests/
+*.md
